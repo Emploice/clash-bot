@@ -86,7 +86,6 @@ def print_battle_log(player_tag):
     percent_looted_dark_elixir = get_percent(looted_dark_elixir, available_dark_elixir)
 
     print(f"----------< Attacked: {name} >----------")
-    print(f"Opponent: {opponent}")
     print(f"Destruction: {destruction}%")
     print(f"Stars: {stars}")
     print(f"----------< Resources Stolen >----------")
