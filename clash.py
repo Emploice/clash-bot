@@ -16,8 +16,8 @@ headers = {
 def get_player_tag(player_tag):
     if player_tag[0] == "#":
         tag = "%23" + player_tag[1:]
-
         return tag
+    
     else:
         raise ValueError("Tag must start with #")
 
